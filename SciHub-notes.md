@@ -1,0 +1,13 @@
+This page is a quick and rough collection of notes on what may be quirks or undocumented features of the [ESA Sentinels Scientific Data Hub] (https://scihub.esa.int) API, as well as exceptions that can occur under unusual circumstances such as outages or maintenance of scihub.esa.int. The aim is to collect information useful for making sentinelsat and applications using it more robust. Be sure to read the [official documentation](https://scihub.esa.int/twiki/do/view/SciHubUserGuide/5APIsAndBatchScripting#Open_Search)  first.
+
+This is NOT the place for reporting issues and bugs of sentinelsat: please open an [issue](https://github.com/ibamacsr/sentinelsat/issues) instead. Other than that, you are invited to share your notes and keep this page up to date as [scihub.esa.int](https://scihub.esa.int) evolves, preferably by [striking through](https://help.github.com/articles/github-flavored-markdown/#strikethrough) ~~outdated content~~. 
+
+### undocumented or surprising scihub API behaviour
+* (29/9/2015) The documented maximum geographic extent of a search polygon is 10 x 10 degrees, however polygons as large as Greenland still seem to work fine.
+
+* (29/9/2015) The documented maximum number of points in a search polygon is 200, however a test polygon with 183 points would not work unless the number of decimal digits in its coordinates is limited to 2. There may be an undocumented limit on the number of bytes in the GeoJSON representation of the poygon.
+
+### exceptions
+* (29/9/2015) `api.get_products()` can raise `ValueError: No JSON object could be decoded`. This was seen to happen when scihub.esa.int is in maintenance mode and intermittently at other times. It is caused by the server returning an HTTP status code 200 OK (so, no `requests.exceptions.HTTPError` is raised) and an HTML page saying: _'PAGE NOT FOUND - Oops, something went wrong. The page you were trying to access is (temporarily) unavailable'_, which of course cannot be parsed as JSON.
+
+* (16/9/2015) `api.download()` and `api.download_all()` can raise `pycurl.error: (52, 'Empty reply from server')`. This was seen to happen when scihub.esa.int is in maintenance mode.
