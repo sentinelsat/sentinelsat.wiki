@@ -3,7 +3,7 @@ This page is a quick and rough collection of notes on what may be quirks or undo
 This is NOT the place for reporting issues and bugs of sentinelsat: please open an [issue](https://github.com/ibamacsr/sentinelsat/issues) instead. Other than that, you are invited to share your notes and keep this page up to date as [scihub.esa.int](https://scihub.esa.int) evolves, preferably by [striking through](https://help.github.com/articles/github-flavored-markdown/#strikethrough) ~~outdated content~~. 
 
 ### API selection
-* (23/11/2015) ESA now provides two APIs: The legacy `https://scihub.esa.int/dhus/` and a new one at `https://scihub.esa.int/apihub/`. As of now the new API is only accessible with accounts created prior to 20/11/2015 and only has data back to 16/11/2015. ESA states that *<the new api> is publishing precisely the same data content as the Scientific Data Hub*. We don't know yet whether the length of the rolling archive will differ between those two.
+* ~~(23/11/2015)~~ (01/01/2016) ESA now provides two APIs: The legacy ~~`https://scihub.esa.int/dhus/`~~ `https://scihub.copernicus.eu/dhus/` and a new one at ~~`https://scihub.esa.int/apihub/`~~ `https://scihub.copernicus.eu/apihub/`. As of now the new API is only accessible with accounts created prior to 20/11/2015 and only has data back to 16/11/2015. ESA states that *<the new api> is publishing precisely the same data content as the Scientific Data Hub*. We don't know yet whether the length of the rolling archive will differ between those two.
 
 * (04/12/2015) ESA just opened up a third API for pre-operational Sentinel-2 images at 'https://scihub.copernicus.eu/s2' which mirrors 'https://scihub.esa.int/s2'
 
