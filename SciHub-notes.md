@@ -17,4 +17,4 @@ This is NOT the place for reporting issues and bugs of sentinelsat: please open 
 
 * (16/9/2015) `SentinelAPI.download()` and `SentinelAPI.download_all()` can raise `pycurl.error: (52, 'Empty reply from server')`. This was seen to happen when scihub.esa.int is in maintenance mode.
 
-* (04/12/2015) 'requests' raises 'Error: hostname 'scihub.copernicus.eu' doesn't match either of 'scihub.esa.int', 'www.scihub.esa.int' when trying to connect to 'scihub.copernicus.eu'. The current solution would be to use 'https://scihub.esa.int/s2/' which seems to be an identical mirror until the certificate issues are ironed out.
+* (04/12/2015) 'requests' raises 'Error: hostname 'scihub.copernicus.eu' doesn't match either of 'scihub.esa.int', 'www.scihub.esa.int' when trying to connect to 'scihub.copernicus.eu'. ~~The current solution would be to use 'https://scihub.esa.int/s2/' which seems to be an identical mirror until the certificate issues are ironed out.~~ This can be solved with `pip install pyopenssl ndg-httpsclient pyasn1` (as documented in [this `requests` issue](https://github.com/kennethreitz/requests/issues/749#issuecomment-19187417))
