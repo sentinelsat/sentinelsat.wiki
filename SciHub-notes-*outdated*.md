@@ -1,3 +1,5 @@
+*Most information on this Wiki page is outdated. It will be left here for reference*
+
 This page is a quick and rough collection of notes on what may be quirks or undocumented features of the [ESA Sentinels Scientific Data Hub] (https://scihub.esa.int) API, as well as exceptions that can occur under unusual circumstances such as outages or maintenance of scihub.esa.int. The aim is to collect information useful for making sentinelsat and applications using it more robust. Be sure to read the [official documentation](https://scihub.esa.int/twiki/do/view/SciHubUserGuide/5APIsAndBatchScripting#Open_Search)  first.
 
 This is NOT the place for reporting issues and bugs of sentinelsat: please open an [issue](https://github.com/ibamacsr/sentinelsat/issues) instead. Other than that, you are invited to share your notes and keep this page up to date as [scihub.esa.int](https://scihub.esa.int) evolves, preferably by [striking through](https://help.github.com/articles/github-flavored-markdown/#strikethrough) ~~outdated content~~. 
